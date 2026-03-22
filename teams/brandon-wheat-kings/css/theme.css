@@ -1,0 +1,20 @@
+/* Brandon Wheat Kings — černá + zlatá */
+:root {
+  --bg-0: #0a0906;
+  --bg-1: #14110a;
+  --bg-2: #1c170c;
+  --purple: #2a2210;
+  --purple-glow: #ffc72c;
+  --violet: #ffe08a;
+  --gold: #ffc72c;
+  --gold-soft: #fff0c2;
+  --amber: #e6a800;
+  --text: #faf6e8;
+  --text-muted: #cfc6a8;
+  --text-dim: #8a8068;
+  --stroke: rgba(255, 200, 80, 0.12);
+  --stroke-gold: rgba(255, 199, 44, 0.35);
+  --glass: rgba(24, 20, 10, 0.65);
+  --glass-strong: rgba(32, 26, 12, 0.82);
+  --shadow-glow: 0 0 60px rgba(255, 199, 44, 0.18);
+}

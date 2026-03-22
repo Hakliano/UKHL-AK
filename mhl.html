@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MHL — Spojené královské hokejové ligy</title>
+    <meta name="description" content="MHL: zápasy, novinky a soupis týmů. Oficiální web Itsokitna Lions." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/ukhl.css" />
+  </head>
+  <body class="ukhl-body" data-ukhl-page="mhl">
+    <div class="ukhl-noise" aria-hidden="true"></div>
+    <header class="ukhl-site-header">
+      <div class="ukhl-header-inner">
+        <a class="ukhl-brand" href="index.html">
+          <span class="ukhl-brand-mark">UKHL-AK</span>
+          <span class="ukhl-brand-sub">MHL</span>
+        </a>
+        <nav class="ukhl-nav" aria-label="Navigace">
+          <a href="index.html">Úvod</a>
+          <a href="bhl.html">BHL</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="ukhl-main">
+      <header class="ukhl-page-hero">
+        <span class="ukhl-kicker">Liga</span>
+        <h1 class="ukhl-page-title">MHL</h1>
+        <p class="ukhl-page-lead">
+          Novinky a zápasy ligy. U týmů níže jsou doplněná loga; aktivní odkaz na plné klubové stránky (jako u
+          Itsokitny) mají <strong>Itsokitna Lions</strong> a všechny týmy, u kterých je dlaždice klikací (vlastní
+          úvod, zápasy, soupiska — bez fotek z jiných klubů, ty si každý tým doplní v <code>js/data.js</code>).
+        </p>
+      </header>
+
+      <section class="ukhl-section" aria-labelledby="mhl-news-title">
+        <header class="ukhl-section-head">
+          <h2 id="mhl-news-title" class="ukhl-section-title">Články</h2>
+          <p class="ukhl-section-lead">Stejný výběr aktualit jako na úvodní stránce UKHL-AK (lze oddělit v datech).</p>
+        </header>
+        <div class="ukhl-article-grid" id="ukhl-mhl-news"></div>
+      </section>
+
+      <section class="ukhl-section" aria-labelledby="mhl-matches-title">
+        <header class="ukhl-section-head">
+          <h2 id="mhl-matches-title" class="ukhl-section-title">Zápasy</h2>
+          <p class="ukhl-section-lead">Přehled kol MHL — ukázková data v <code>js/ukhl-data.js</code>.</p>
+        </header>
+        <div class="ukhl-match-list" id="ukhl-mhl-matches"></div>
+      </section>
+
+      <section class="ukhl-section" aria-labelledby="mhl-teams-title">
+        <header class="ukhl-section-head">
+          <h2 id="mhl-teams-title" class="ukhl-section-title">Hokejové týmy</h2>
+          <p class="ukhl-section-lead">
+            Seznam a loga jsou v poli <code>mhlTeams</code> v <code>js/ukhl-data.js</code>.
+          </p>
+        </header>
+        <div class="ukhl-team-grid" id="ukhl-mhl-teams"></div>
+      </section>
+
+      <p class="ukhl-back"><a href="index.html">← Zpět na UKHL-AK</a></p>
+    </main>
+
+    <footer class="ukhl-site-footer">
+      <p>MHL · UKHL-AK</p>
+    </footer>
+
+    <script src="js/ukhl-data.js"></script>
+    <script src="js/ukhl-main.js"></script>
+  </body>
+</html>

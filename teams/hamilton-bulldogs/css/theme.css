@@ -1,0 +1,20 @@
+/* Hamilton Bulldogs — červená + modrá */
+:root {
+  --bg-0: #070a12;
+  --bg-1: #0c1224;
+  --bg-2: #101a32;
+  --purple: #003087;
+  --purple-glow: #c8102e;
+  --violet: #4a8cff;
+  --gold: #e8ecf8;
+  --gold-soft: #f2f5ff;
+  --amber: #4a8cff;
+  --text: #f4f6fb;
+  --text-muted: #b4bdd4;
+  --text-dim: #6a7490;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(0, 48, 135, 0.35);
+  --glass: rgba(12, 18, 36, 0.62);
+  --glass-strong: rgba(16, 24, 48, 0.8);
+  --shadow-glow: 0 0 60px rgba(200, 16, 46, 0.2);
+}

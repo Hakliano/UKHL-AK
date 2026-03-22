@@ -1,0 +1,20 @@
+/* Montreal Capitals — modrá + červená + bílá */
+:root {
+  --bg-0: #060a14;
+  --bg-1: #0c1428;
+  --bg-2: #101a38;
+  --purple: #1e3a8a;
+  --purple-glow: #c8102e;
+  --violet: #60a5fa;
+  --gold: #f8fafc;
+  --gold-soft: #e2e8f0;
+  --amber: #93c5fd;
+  --text: #f4f6fb;
+  --text-muted: #b4c0dc;
+  --text-dim: #6a7898;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(200, 16, 46, 0.28);
+  --glass: rgba(14, 24, 48, 0.6);
+  --glass-strong: rgba(18, 32, 56, 0.78);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 20%, transparent);
+}

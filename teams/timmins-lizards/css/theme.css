@@ -1,0 +1,20 @@
+/* Timmins Lizards — zelená + písek */
+:root {
+  --bg-0: #052e16;
+  --bg-1: #0a3d1f;
+  --bg-2: #0f4d28;
+  --purple: #166534;
+  --purple-glow: #4ade80;
+  --violet: #86efac;
+  --gold: #fefce8;
+  --gold-soft: #fef9c3;
+  --amber: #facc15;
+  --text: #f7fee7;
+  --text-muted: #d9f99d;
+  --text-dim: #65a30d;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(74, 222, 128, 0.28);
+  --glass: rgba(15, 60, 35, 0.62);
+  --glass-strong: rgba(20, 80, 45, 0.82);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}

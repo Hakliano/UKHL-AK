@@ -1,0 +1,20 @@
+/* London Knights — zelená + stříbro */
+:root {
+  --bg-0: #050a08;
+  --bg-1: #0a1610;
+  --bg-2: #0e2218;
+  --purple: #14532d;
+  --purple-glow: #22c55e;
+  --violet: #86efac;
+  --gold: #e2e8f0;
+  --gold-soft: #f1f5f9;
+  --amber: #94a3b8;
+  --text: #f0fdf4;
+  --text-muted: #b8d4c4;
+  --text-dim: #6b9080;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(34, 197, 94, 0.28);
+  --glass: rgba(12, 28, 20, 0.6);
+  --glass-strong: rgba(16, 40, 28, 0.78);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 18%, transparent);
+}

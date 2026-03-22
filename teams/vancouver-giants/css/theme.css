@@ -1,0 +1,20 @@
+/* Vancouver Giants — modrozelená + bílá */
+:root {
+  --bg-0: #041c24;
+  --bg-1: #0a2834;
+  --bg-2: #0f3644;
+  --purple: #0e7490;
+  --purple-glow: #22d3ee;
+  --violet: #a5f3fc;
+  --gold: #f0fdfa;
+  --gold-soft: #ccfbf1;
+  --amber: #5eead4;
+  --text: #f8fafc;
+  --text-muted: #cbd5e1;
+  --text-dim: #64748b;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(34, 211, 238, 0.28);
+  --glass: rgba(20, 40, 55, 0.62);
+  --glass-strong: rgba(20, 55, 75, 0.82);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}

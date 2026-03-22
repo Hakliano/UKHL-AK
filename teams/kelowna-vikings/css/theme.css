@@ -1,0 +1,20 @@
+/* Kelowna Vikings — modrá + zelená */
+:root {
+  --bg-0: #050e18;
+  --bg-1: #0a1828;
+  --bg-2: #0d2238;
+  --purple: #1e4d7b;
+  --purple-glow: #3b82c4;
+  --violet: #5eead4;
+  --gold: #c9e8ff;
+  --gold-soft: #e8f4ff;
+  --amber: #38bdf8;
+  --text: #f0f7fc;
+  --text-muted: #a8c0d8;
+  --text-dim: #6a849e;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(56, 189, 248, 0.28);
+  --glass: rgba(14, 28, 48, 0.58);
+  --glass-strong: rgba(18, 36, 56, 0.78);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 20%, transparent);
+}

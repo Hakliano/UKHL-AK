@@ -1,0 +1,20 @@
+/* Sherbrooke Phoenix — ohnivá oranžová + uhel */
+:root {
+  --bg-0: #140804;
+  --bg-1: #1f0c06;
+  --bg-2: #2a1008;
+  --purple: #9a3412;
+  --purple-glow: #fb923c;
+  --violet: #fed7aa;
+  --gold: #fff7ed;
+  --gold-soft: #ffedd5;
+  --amber: #ea580c;
+  --text: #fff7ed;
+  --text-muted: #fdba74;
+  --text-dim: #9a3412;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(251, 146, 60, 0.32);
+  --glass: rgba(50, 25, 12, 0.62);
+  --glass-strong: rgba(70, 35, 18, 0.82);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}

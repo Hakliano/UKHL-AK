@@ -1,0 +1,20 @@
+/* Medicine Hat Tigers — oranžová + černá */
+:root {
+  --bg-0: #0f0804;
+  --bg-1: #1a0f08;
+  --bg-2: #241208;
+  --purple: #7c2d12;
+  --purple-glow: #ea580c;
+  --violet: #fb923c;
+  --gold: #fbbf24;
+  --gold-soft: #fde68a;
+  --amber: #f97316;
+  --text: #fff7ed;
+  --text-muted: #e7c4a8;
+  --text-dim: #9a7860;
+  --stroke: rgba(255, 180, 100, 0.12);
+  --stroke-gold: rgba(234, 88, 12, 0.35);
+  --glass: rgba(40, 20, 10, 0.62);
+  --glass-strong: rgba(52, 24, 12, 0.8);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 25%, transparent);
+}

@@ -1,0 +1,776 @@
+/* UKHL-AK — nadřazený portál (MHL / BHL) */
+:root {
+  --ukhl-bg: #070712;
+  --ukhl-surface: rgba(255, 255, 255, 0.04);
+  --ukhl-surface2: rgba(255, 255, 255, 0.07);
+  --ukhl-border: rgba(255, 255, 255, 0.1);
+  --ukhl-text: #e8e6f4;
+  --ukhl-muted: #9b94b8;
+  --ukhl-gold: #e8c547;
+  --ukhl-gold-dim: rgba(232, 197, 71, 0.35);
+  --ukhl-blue: #3b82f6;
+  --ukhl-mhl-red: #c41e3a;
+  --ukhl-radius: 20px;
+  --ukhl-radius-lg: 28px;
+  --ukhl-font-display: "Syne", system-ui, sans-serif;
+  --ukhl-font-body: "DM Sans", system-ui, sans-serif;
+  --ukhl-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ukhl-league-card {
+    transition: none !important;
+  }
+}
+
+body.ukhl-body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--ukhl-font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ukhl-text);
+  background:
+    radial-gradient(ellipse 100% 80% at 50% -20%, rgba(59, 130, 246, 0.12), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 100% 40%, rgba(196, 30, 58, 0.08), transparent 50%),
+    radial-gradient(ellipse 60% 40% at 0% 80%, rgba(232, 197, 71, 0.06), transparent 50%),
+    var(--ukhl-bg);
+}
+
+.ukhl-noise {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  z-index: 0;
+}
+
+.ukhl-site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid var(--ukhl-border);
+  background: rgba(7, 7, 18, 0.72);
+  backdrop-filter: blur(20px) saturate(1.3);
+}
+
+.ukhl-header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.ukhl-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.ukhl-brand-mark {
+  font-family: var(--ukhl-font-display);
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  background: linear-gradient(120deg, #fff 0%, var(--ukhl-gold) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ukhl-brand-sub {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ukhl-muted);
+}
+
+.ukhl-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  justify-content: flex-end;
+}
+
+.ukhl-nav a {
+  color: var(--ukhl-muted);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+
+.ukhl-nav a:hover,
+.ukhl-nav a:focus-visible {
+  color: var(--ukhl-text);
+  border-color: var(--ukhl-border);
+  background: var(--ukhl-surface);
+  outline: none;
+}
+
+.ukhl-main {
+  position: relative;
+  z-index: 1;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+.ukhl-page-hero {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ukhl-kicker {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--ukhl-gold);
+  margin-bottom: 0.75rem;
+}
+
+.ukhl-page-title {
+  font-family: var(--ukhl-font-display);
+  font-weight: 800;
+  font-size: clamp(2.2rem, 5vw, 3.25rem);
+  line-height: 1.1;
+  margin: 0 0 1rem;
+  letter-spacing: -0.02em;
+}
+
+.ukhl-page-lead {
+  margin: 0;
+  color: var(--ukhl-muted);
+  font-size: 1.05rem;
+}
+
+/* Obří výběr lig */
+.ukhl-league-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-bottom: 3.5rem;
+}
+
+@media (min-width: 860px) {
+  .ukhl-league-split {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    min-height: min(52vh, 560px);
+  }
+}
+
+.ukhl-league-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: min(48vh, 520px);
+  padding: 2rem 1.5rem;
+  border-radius: var(--ukhl-radius-lg);
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--ukhl-border);
+  background: var(--ukhl-surface);
+  box-shadow: var(--ukhl-shadow);
+  overflow: hidden;
+  transition: transform 0.35s ease, border-color 0.25s ease, box-shadow 0.35s ease;
+}
+
+.ukhl-league-card:hover,
+.ukhl-league-card:focus-visible {
+  transform: translateY(-4px) scale(1.01);
+  border-color: var(--ukhl-gold-dim);
+  box-shadow: 0 32px 100px rgba(0, 0, 0, 0.55);
+  outline: none;
+}
+
+.ukhl-league-card--mhl {
+  background:
+    linear-gradient(165deg, rgba(37, 99, 235, 0.2) 0%, transparent 45%),
+    var(--ukhl-surface);
+}
+
+.ukhl-league-card--bhl {
+  background:
+    linear-gradient(165deg, rgba(0, 0, 0, 0.6) 0%, rgba(232, 197, 71, 0.06) 100%),
+    var(--ukhl-surface);
+}
+
+.ukhl-league-emblem {
+  display: block;
+  width: min(100%, 340px);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 40px rgba(0, 0, 0, 0.4));
+}
+
+.ukhl-league-card h2 {
+  font-family: var(--ukhl-font-display);
+  font-size: clamp(1.75rem, 4vw, 2.35rem);
+  font-weight: 800;
+  margin: 1.25rem 0 0.35rem;
+  letter-spacing: -0.02em;
+}
+
+/* Sekce */
+.ukhl-section {
+  margin-bottom: 3rem;
+}
+
+.ukhl-section-head {
+  margin-bottom: 1.25rem;
+}
+
+.ukhl-section-title {
+  font-family: var(--ukhl-font-display);
+  font-size: 1.65rem;
+  font-weight: 700;
+  margin: 0 0 0.35rem;
+  letter-spacing: -0.02em;
+}
+
+.ukhl-section-lead {
+  margin: 0;
+  color: var(--ukhl-muted);
+  font-size: 0.95rem;
+}
+
+.ukhl-match-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ukhl-match-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.85rem 1.1rem;
+  border-radius: var(--ukhl-radius);
+  border: 1px solid var(--ukhl-border);
+  background: var(--ukhl-surface2);
+}
+
+.ukhl-match-meta {
+  flex: 1 0 100%;
+}
+
+.ukhl-match-date {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ukhl-gold);
+  white-space: nowrap;
+}
+
+.ukhl-match-teams {
+  flex: 1 1 200px;
+  font-weight: 600;
+  font-size: 0.98rem;
+  min-width: 0;
+}
+
+.ukhl-match-score {
+  font-family: var(--ukhl-font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-align: right;
+}
+
+.ukhl-score-soon {
+  color: var(--ukhl-muted);
+  font-weight: 500;
+}
+
+.ukhl-match-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(232, 197, 71, 0.12);
+  color: var(--ukhl-gold);
+  border: 1px solid var(--ukhl-gold-dim);
+}
+
+.ukhl-article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.ukhl-article-card {
+  padding: 1.25rem;
+  border-radius: var(--ukhl-radius);
+  border: 1px solid var(--ukhl-border);
+  background: var(--ukhl-surface2);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.ukhl-article-card:hover {
+  border-color: rgba(232, 197, 71, 0.35);
+  transform: translateY(-2px);
+}
+
+.ukhl-article-date {
+  font-size: 0.8rem;
+  color: var(--ukhl-muted);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.ukhl-article-title {
+  font-family: var(--ukhl-font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+  line-height: 1.3;
+}
+
+.ukhl-article-excerpt {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ukhl-muted);
+}
+
+.ukhl-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.ukhl-photo-card {
+  margin: 0;
+  border-radius: var(--ukhl-radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--ukhl-border);
+  background: var(--ukhl-surface);
+  box-shadow: var(--ukhl-shadow);
+}
+
+.ukhl-photo-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.ukhl-photo-card figcaption {
+  padding: 0.85rem 1rem;
+  font-size: 0.88rem;
+  color: var(--ukhl-muted);
+  border-top: 1px solid var(--ukhl-border);
+}
+
+/* MHL — týmy */
+.ukhl-team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.75rem;
+}
+
+.ukhl-team-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-height: 5.5rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--ukhl-radius);
+  border: 1px solid var(--ukhl-border);
+  background: var(--ukhl-surface2);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.ukhl-team-tile--link:hover,
+.ukhl-team-tile--link:focus-visible {
+  border-color: var(--ukhl-gold-dim);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(59, 130, 246, 0.15);
+  outline: none;
+}
+
+.ukhl-team-tile--disabled {
+  opacity: 0.72;
+  cursor: default;
+}
+
+.ukhl-team-tile-inner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ukhl-team-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 4px;
+}
+
+.ukhl-team-logo--placeholder {
+  display: inline-block;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  border: 1px dashed var(--ukhl-border);
+}
+
+.ukhl-team-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+.ukhl-team-soon {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ukhl-muted);
+}
+
+.ukhl-back {
+  margin-top: 2rem;
+}
+
+.ukhl-back a {
+  color: var(--ukhl-gold);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.ukhl-back a:hover,
+.ukhl-back a:focus-visible {
+  text-decoration: underline;
+  outline: none;
+}
+
+.ukhl-site-footer {
+  position: relative;
+  z-index: 1;
+  border-top: 1px solid var(--ukhl-border);
+  padding: 2rem 1.25rem;
+  text-align: center;
+  color: var(--ukhl-muted);
+  font-size: 0.88rem;
+}
+
+.ukhl-empty {
+  padding: 2rem;
+  text-align: center;
+  border-radius: var(--ukhl-radius);
+  border: 1px dashed var(--ukhl-border);
+  color: var(--ukhl-muted);
+}
+
+.ukhl-bhl-emblem-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0 1rem;
+}
+
+.ukhl-bhl-emblem {
+  width: min(100%, 400px);
+  height: auto;
+  filter: drop-shadow(0 16px 48px rgba(0, 0, 0, 0.5));
+}
+
+/* Článek — hlavní komentátoři (dvě stejně velké fotky) */
+.ukhl-commentators-article {
+  padding: 1.5rem 0 0;
+  border-top: 1px solid var(--ukhl-border);
+}
+
+.ukhl-commentators-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 2rem;
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  .ukhl-commentators-photos {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Článek o zakladatelích (pod medailonky, nad seznamem komentátorů) */
+.ukhl-founders-article {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  min-width: 0;
+  width: 100%;
+  margin-top: 2rem;
+  padding: 1.35rem 1.35rem 1.45rem;
+  border-radius: var(--ukhl-radius-lg);
+  border: 1px solid var(--ukhl-border);
+  background: var(--ukhl-surface2);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+}
+
+.ukhl-founders-title {
+  font-family: var(--ukhl-font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+.ukhl-founders-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem 1.25rem;
+  align-items: stretch;
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .ukhl-founders-photos {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ukhl-founders-figure {
+  margin: 0;
+  border-radius: var(--ukhl-radius);
+  overflow: hidden;
+  border: 1px solid var(--ukhl-border);
+  background: var(--ukhl-surface);
+  aspect-ratio: 16 / 10;
+  min-height: clamp(11rem, 26vw, 20rem);
+}
+
+.ukhl-founders-figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.ukhl-founders-copy {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--ukhl-muted);
+  max-width: 58rem;
+  margin-inline: auto;
+}
+
+.ukhl-founders-copy p {
+  margin: 0 0 0.85rem;
+}
+
+.ukhl-founders-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.ukhl-commentator-block {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  min-width: 0;
+}
+
+/* Dvě fotky vedle sebe nad medailonkem */
+.ukhl-commentator-figures {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem 0.65rem;
+  width: 100%;
+  max-width: 15rem;
+  margin-inline: auto;
+  align-items: stretch;
+}
+
+.ukhl-commentator-figure {
+  margin: 0;
+  border-radius: var(--ukhl-radius);
+  overflow: hidden;
+  border: 1px solid var(--ukhl-border);
+  background: var(--ukhl-surface);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  min-width: 0;
+}
+
+.ukhl-commentator-figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.ukhl-commentator-copy {
+  padding: 0 0.15rem;
+}
+
+.ukhl-commentator-name {
+  font-family: var(--ukhl-font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0 0 0.35rem;
+  letter-spacing: -0.02em;
+}
+
+.ukhl-commentator-role {
+  margin: 0 0 0.85rem;
+  color: var(--ukhl-gold);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.ukhl-commentator-facts {
+  margin: 0 0 1rem;
+  padding-left: 1.15rem;
+  color: var(--ukhl-muted);
+  font-size: 0.92rem;
+}
+
+.ukhl-commentator-facts li {
+  margin-bottom: 0.45rem;
+}
+
+.ukhl-commentator-facts li:last-child {
+  margin-bottom: 0;
+}
+
+.ukhl-commentator-contact {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.ukhl-commentator-contact a {
+  color: var(--ukhl-blue);
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.ukhl-commentator-contact a:hover,
+.ukhl-commentator-contact a:focus-visible {
+  text-decoration: underline;
+  outline: none;
+}
+
+.ukhl-commentators-lists {
+  margin-top: 2.25rem;
+  padding: 1.5rem 1.25rem;
+  border-radius: var(--ukhl-radius-lg);
+  border: 1px solid var(--ukhl-border);
+  background: var(--ukhl-surface2);
+}
+
+.ukhl-commentators-lists-title {
+  font-family: var(--ukhl-font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 1.25rem;
+}
+
+.ukhl-commentators-lists-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 2rem;
+}
+
+@media (max-width: 720px) {
+  .ukhl-commentators-lists-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ukhl-commentators-league-title {
+  font-family: var(--ukhl-font-body);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ukhl-gold);
+  margin: 0 0 0.65rem;
+}
+
+.ukhl-commentator-pairs {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.9rem;
+  color: var(--ukhl-muted);
+  line-height: 1.55;
+}
+
+.ukhl-commentator-pairs li {
+  margin-bottom: 0.65rem;
+}
+
+.ukhl-commentator-pairs li:last-child {
+  margin-bottom: 0;
+}
+
+.ukhl-commentators-more {
+  margin: 1.35rem 0 0;
+  text-align: center;
+}
+
+.ukhl-commentators-more-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  font-weight: 600;
+  color: var(--ukhl-gold);
+  text-decoration: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--ukhl-gold-dim);
+  background: rgba(232, 197, 71, 0.06);
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.ukhl-commentators-more-link:hover,
+.ukhl-commentators-more-link:focus-visible {
+  background: rgba(232, 197, 71, 0.12);
+  border-color: var(--ukhl-gold);
+  outline: none;
+}

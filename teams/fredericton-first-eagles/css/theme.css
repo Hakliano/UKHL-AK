@@ -1,0 +1,20 @@
+/* Fredericton First Eagles — modrá + červená + zlato */
+:root {
+  --bg-0: #061018;
+  --bg-1: #0c1c2e;
+  --bg-2: #102238;
+  --purple: #1a4a78;
+  --purple-glow: #c41e3a;
+  --violet: #c9a227;
+  --gold: #c9a227;
+  --gold-soft: #e8d89a;
+  --amber: #e85d4a;
+  --text: #f0f6fc;
+  --text-muted: #a8bdd4;
+  --text-dim: #6a849e;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(201, 162, 39, 0.35);
+  --glass: rgba(12, 28, 46, 0.58);
+  --glass-strong: rgba(16, 36, 56, 0.78);
+  --shadow-glow: 0 0 60px rgba(30, 90, 140, 0.25);
+}

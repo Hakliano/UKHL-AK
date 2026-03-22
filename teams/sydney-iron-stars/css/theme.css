@@ -1,0 +1,20 @@
+/* Sydney Iron Stars — ocelová modř + stříbro */
+:root {
+  --bg-0: #0a1218;
+  --bg-1: #0f1a2a;
+  --bg-2: #152238;
+  --purple: #1e3a8a;
+  --purple-glow: #38bdf8;
+  --violet: #bae6fd;
+  --gold: #e2e8f0;
+  --gold-soft: #cbd5e1;
+  --amber: #94a3b8;
+  --text: #f1f5f9;
+  --text-muted: #cbd5e1;
+  --text-dim: #64748b;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(56, 189, 248, 0.28);
+  --glass: rgba(20, 40, 70, 0.62);
+  --glass-strong: rgba(30, 55, 90, 0.82);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}

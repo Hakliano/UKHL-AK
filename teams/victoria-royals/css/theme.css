@@ -1,0 +1,20 @@
+/* Victoria Royals — královská fialová + zlato */
+:root {
+  --bg-0: #0f0618;
+  --bg-1: #1a0d28;
+  --bg-2: #241238;
+  --purple: #5b21b6;
+  --purple-glow: #fbbf24;
+  --violet: #fde68a;
+  --gold: #fffbeb;
+  --gold-soft: #fef3c7;
+  --amber: #d97706;
+  --text: #faf5ff;
+  --text-muted: #e9d5ff;
+  --text-dim: #a78bfa;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(251, 191, 36, 0.32);
+  --glass: rgba(40, 20, 70, 0.62);
+  --glass-strong: rgba(55, 28, 95, 0.82);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}

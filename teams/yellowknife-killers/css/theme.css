@@ -1,0 +1,20 @@
+/* Yellowknife Killers — černá + červená */
+:root {
+  --bg-0: #0a0505;
+  --bg-1: #140808;
+  --bg-2: #1c0c0c;
+  --purple: #7f1d1d;
+  --purple-glow: #ef4444;
+  --violet: #fca5a5;
+  --gold: #fef2f2;
+  --gold-soft: #fecaca;
+  --amber: #f87171;
+  --text: #fef2f2;
+  --text-muted: #fecaca;
+  --text-dim: #991b1b;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(239, 68, 68, 0.32);
+  --glass: rgba(30, 10, 10, 0.62);
+  --glass-strong: rgba(45, 15, 15, 0.82);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}

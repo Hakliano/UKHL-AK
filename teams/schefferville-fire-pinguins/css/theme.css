@@ -1,0 +1,20 @@
+/* Schefferville Fire — ohnivé červenooranžové */
+:root {
+  --bg-0: #140604;
+  --bg-1: #221008;
+  --bg-2: #2c140a;
+  --purple: #7f1d1d;
+  --purple-glow: #ef4444;
+  --violet: #fca5a5;
+  --gold: #fde68a;
+  --gold-soft: #fef3c7;
+  --amber: #f97316;
+  --text: #fff7ed;
+  --text-muted: #e7c4b0;
+  --text-dim: #9a7560;
+  --stroke: rgba(255, 120, 80, 0.14);
+  --stroke-gold: rgba(249, 115, 22, 0.35);
+  --glass: rgba(44, 20, 10, 0.62);
+  --glass-strong: rgba(56, 24, 12, 0.8);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 24%, transparent);
+}

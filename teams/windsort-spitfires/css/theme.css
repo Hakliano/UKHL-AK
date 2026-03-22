@@ -1,0 +1,20 @@
+/* Windsor Spitfires — červená + černá */
+:root {
+  --bg-0: #0f0404;
+  --bg-1: #1a0808;
+  --bg-2: #240c0c;
+  --purple: #991b1b;
+  --purple-glow: #f87171;
+  --violet: #fecaca;
+  --gold: #fef2f2;
+  --gold-soft: #fee2e2;
+  --amber: #ef4444;
+  --text: #fef2f2;
+  --text-muted: #fecaca;
+  --text-dim: #b91c1c;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(248, 113, 113, 0.32);
+  --glass: rgba(40, 12, 12, 0.62);
+  --glass-strong: rgba(55, 18, 18, 0.82);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}

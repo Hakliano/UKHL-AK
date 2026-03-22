@@ -1,0 +1,20 @@
+/* Saskatoon Blades — zlatá + tmavě modrá */
+:root {
+  --bg-0: #06080f;
+  --bg-1: #0c1020;
+  --bg-2: #101830;
+  --purple: #1e293b;
+  --purple-glow: #eab308;
+  --violet: #fde047;
+  --gold: #facc15;
+  --gold-soft: #fef9c3;
+  --amber: #ca8a04;
+  --text: #fefce8;
+  --text-muted: #d4c8a0;
+  --text-dim: #8a8468;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(234, 179, 8, 0.35);
+  --glass: rgba(16, 24, 48, 0.58);
+  --glass-strong: rgba(22, 32, 56, 0.78);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--gold) 18%, transparent);
+}

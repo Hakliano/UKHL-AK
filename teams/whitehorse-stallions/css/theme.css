@@ -1,0 +1,20 @@
+/* Whitehorse Stallions — hnědá + krémová */
+:root {
+  --bg-0: #1c1410;
+  --bg-1: #2a1f18;
+  --bg-2: #3a2d24;
+  --purple: #78350f;
+  --purple-glow: #fbbf24;
+  --violet: #fde68a;
+  --gold: #fffbeb;
+  --gold-soft: #fef3c7;
+  --amber: #d97706;
+  --text: #fffbeb;
+  --text-muted: #fde68a;
+  --text-dim: #a16207;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(251, 191, 36, 0.3);
+  --glass: rgba(50, 35, 25, 0.62);
+  --glass-strong: rgba(65, 45, 32, 0.82);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}

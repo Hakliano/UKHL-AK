@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zápasy — Sydney Iron Stars</title>
+    <meta name="description" content="Odehrané a nadcházející zápasy Sydney Iron Stars." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../shared/css/club-style.css" />
+    <link rel="stylesheet" href="css/theme.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo-link" href="index.html">
+          <img data-logo-src width="56" height="56" src="" alt="" />
+          <span class="brand-text">
+            <span class="brand-name" data-club-name>Sydney Iron Stars</span>
+            <span class="brand-sub">Kalendář zápasů</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Hlavní menu">
+          <a href="../../index.html">UKHL-AK</a>
+          <a href="../../mhl.html">MHL</a>
+          <a href="index.html">Domů</a>
+          <a href="index.html#novinky">Novinky</a>
+          <a href="index.html#soupiska">Soupiska</a>
+          <a href="index.html#fanshop">Fanshop</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container page-main">
+      <header class="page-hero">
+        <span class="section-kicker">Kalendář</span>
+        <h1 class="page-title">Přehled zápasů</h1>
+        <p class="page-lead">
+          Soupis odehraných utkání a nadcházejících kol. Úpravy v souboru <code>js/data.js</code>.
+        </p>
+      </header>
+
+      <section class="section-block page-section">
+        <header class="section-head section-head--compact">
+          <h2 class="section-title">Odehrané zápasy</h2>
+        </header>
+        <div class="match-list" id="matches-past"></div>
+      </section>
+
+      <section class="section-block page-section">
+        <header class="section-head section-head--compact">
+          <h2 class="section-title">Nadcházející zápasy</h2>
+        </header>
+        <div class="match-list" id="matches-future"></div>
+      </section>
+
+      <p class="back-link-wrap">
+        <a class="back-link" href="index.html">← Zpět na úvodní stránku</a>
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>Klub</h4>
+          <p><strong data-club-footer-name>Sydney Iron Stars</strong></p>
+          <p data-club-footer-club>Klub MHL · UKHL-AK</p>
+        </div>
+        <div>
+          <h4>Sponzor</h4>
+          <p class="sponsor" data-club-sponsor>—</p>
+        </div>
+        <div>
+          <h4>Portál</h4>
+          <p>
+            <a href="../../index.html">UKHL-AK</a> · <a href="../../mhl.html">MHL</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="../shared/js/club-main.js"></script>
+  </body>
+</html>

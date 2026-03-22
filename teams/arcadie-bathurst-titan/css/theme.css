@@ -1,0 +1,20 @@
+/* Arcadie-Bathurst Titan — červená + modrá (nadřazuje proměnné z club-style.css) */
+:root {
+  --bg-0: #050a14;
+  --bg-1: #0c1528;
+  --bg-2: #101e38;
+  --purple: #6b1024;
+  --purple-glow: #c8102e;
+  --violet: #7eb8f0;
+  --gold: #e8eef8;
+  --gold-soft: #f2f6ff;
+  --amber: #4a90d9;
+  --text: #f2f4fb;
+  --text-muted: #aeb8d4;
+  --text-dim: #6b7694;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(200, 16, 46, 0.35);
+  --glass: rgba(10, 18, 40, 0.62);
+  --glass-strong: rgba(14, 24, 48, 0.78);
+  --shadow-glow: 0 0 60px rgba(200, 16, 46, 0.22);
+}

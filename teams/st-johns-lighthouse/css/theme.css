@@ -1,0 +1,20 @@
+/* St. John’s Lighthouse — námořní modř + jantar */
+:root {
+  --bg-0: #050a14;
+  --bg-1: #0c1524;
+  --bg-2: #122238;
+  --purple: #1e3a5f;
+  --purple-glow: #f59e0b;
+  --violet: #fcd34d;
+  --gold: #fef3c7;
+  --gold-soft: #fde68a;
+  --amber: #fbbf24;
+  --text: #f8fafc;
+  --text-muted: #cbd5e1;
+  --text-dim: #64748b;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(245, 158, 11, 0.35);
+  --glass: rgba(15, 30, 55, 0.62);
+  --glass-strong: rgba(20, 40, 70, 0.82);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}

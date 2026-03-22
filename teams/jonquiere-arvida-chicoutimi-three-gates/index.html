@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jonquière - Arvida - Chicoutimi Three Gates — oficiální stránky klubu</title>
+    <meta
+      name="description"
+      content="Hokejový klub Jonquière - Arvida - Chicoutimi Three Gates — novinky, zápasy, soupiska, fanshop a galerie."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../shared/css/club-style.css" />
+    <link rel="stylesheet" href="css/theme.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo-link" href="index.html">
+          <img data-logo-src width="56" height="56" src="" alt="" />
+          <span class="brand-text">
+            <span class="brand-name" data-club-name>Jonquière - Arvida - Chicoutimi Three Gates</span>
+            <span class="brand-sub" data-club-brand-sub>Hokejový klub</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Hlavní menu">
+          <a href="../../index.html">UKHL-AK</a>
+          <a href="../../mhl.html">MHL</a>
+          <a href="#novinky">Novinky</a>
+          <a href="#zapasy-banner">Zápasy</a>
+          <a href="matches.html">Kalendář zápasů</a>
+          <a href="#fanshop">Fanshop</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#soupiska">Soupiska</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <p class="hero-eyebrow" data-club-eyebrow>Hokejový klub · sezóna v plném proudu</p>
+          <h1 id="hero-title" class="hero-title" data-club-name>Jonquière - Arvida - Chicoutimi Three Gates</h1>
+          <p class="tagline" data-club-tagline>
+            Novinky ze šatny, výsledky a nadcházející zápasy — v barvách, které na ledě poznáš na
+            první pohled.
+          </p>
+          <figure class="hero-logo-wrap">
+            <img class="hero-logo-img" data-logo-src width="360" height="360" src="" alt="" />
+          </figure>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#novinky">Novinky</a>
+            <a class="btn btn-ghost" href="matches.html">Kalendář zápasů</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-pill" data-club-pill>
+              <span class="hero-pill-label">Manažer</span>
+              <span class="hero-pill-value">—</span>
+            </div>
+            <div class="hero-pill" data-club-pill>
+              <span class="hero-pill-label">Hlavní sponzor</span>
+              <span class="hero-pill-value">—</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="zapasy-banner" class="container section-block">
+        <header class="section-head">
+          <span class="section-kicker">Živý přehled</span>
+          <h2 class="section-title">Zápasy za poslední měsíc</h2>
+        </header>
+        <div class="match-banner-wrap">
+          <p class="label">Posuvný pás — najetím myši pozastavíš</p>
+          <div class="match-marquee" id="match-marquee" aria-hidden="true"></div>
+        </div>
+        <p class="section-footnote">
+          Kompletní přehled odehraných i nadcházejících utkání najdete na stránce
+          <a href="matches.html">Kalendář zápasů</a>.
+        </p>
+      </section>
+
+      <section id="novinky" class="container section-block">
+        <header class="section-head">
+          <span class="section-kicker">Z šatny</span>
+          <h2 class="section-title">Novinky</h2>
+        </header>
+        <div class="grid-2" id="news-grid"></div>
+      </section>
+
+      <section id="fanshop" class="container section-block">
+        <header class="section-head">
+          <span class="section-kicker">Podpoř tým</span>
+          <h2 class="section-title">Fanshop</h2>
+        </header>
+        <p class="section-lead" data-club-fanshop-lead>
+          Podpořte klub nákupem zboží. Tlačítka slouží jako ukázka — propojení s platební bránou lze
+          doplnit později.
+        </p>
+        <div class="merch-grid" id="merch-grid"></div>
+      </section>
+
+      <section id="galerie" class="container section-block">
+        <header class="section-head">
+          <span class="section-kicker">Momenty</span>
+          <h2 class="section-title">Fotogalerie</h2>
+        </header>
+        <p class="section-lead" data-club-gallery-lead>
+          Momentky z týmu — fotky upravíte v souboru <code>js/data.js</code>.
+        </p>
+        <div class="gallery" id="gallery-grid"></div>
+      </section>
+
+      <section id="soupiska" class="container section-block">
+        <header class="section-head">
+          <span class="section-kicker">Mužstvo</span>
+          <h2 class="section-title">Soupiska</h2>
+        </header>
+        <div class="table-wrap">
+          <table class="roster">
+            <thead>
+              <tr>
+                <th>Pozice</th>
+                <th>Jméno</th>
+                <th>Příjmení</th>
+                <th>Číslo</th>
+                <th>Stát</th>
+              </tr>
+            </thead>
+            <tbody id="roster-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>Klub</h4>
+          <p><strong data-club-footer-name>Jonquière - Arvida - Chicoutimi Three Gates</strong></p>
+          <p data-club-footer-club>Klub MHL · UKHL-AK</p>
+        </div>
+        <div>
+          <h4>Sponzor</h4>
+          <p class="sponsor" data-club-sponsor>—</p>
+          <p data-club-sponsor-detail>Hlavní partner klubu</p>
+        </div>
+        <div>
+          <h4>Navigace</h4>
+          <p>
+            <a href="../../index.html">UKHL-AK</a> ·
+            <a href="../../mhl.html">MHL</a> ·
+            <a href="index.html">Domů</a> ·
+            <a href="matches.html">Zápasy</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      id="gallery-lightbox"
+      class="gallery-lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Zvětšená fotografie"
+      hidden
+    >
+      <button type="button" class="gallery-lightbox__close" aria-label="Zavřít">×</button>
+      <div class="gallery-lightbox__backdrop" data-lightbox-close tabindex="-1"></div>
+      <figure class="gallery-lightbox__inner">
+        <img id="gallery-lightbox-img" src="" alt="" />
+        <figcaption id="gallery-lightbox-caption"></figcaption>
+      </figure>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="../shared/js/club-main.js"></script>
+  </body>
+</html>

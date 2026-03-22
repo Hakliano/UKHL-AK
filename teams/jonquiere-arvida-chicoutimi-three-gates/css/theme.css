@@ -1,0 +1,20 @@
+/* Jonquière / Chicoutimi — teal + zlato */
+:root {
+  --bg-0: #051016;
+  --bg-1: #0a1c24;
+  --bg-2: #0d2832;
+  --purple: #0d5c6b;
+  --purple-glow: #2ec4b6;
+  --violet: #7dd3fc;
+  --gold: #e8c547;
+  --gold-soft: #f5e6a8;
+  --amber: #f4a261;
+  --text: #f0fafc;
+  --text-muted: #a8c4cc;
+  --text-dim: #6a8a94;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(232, 197, 71, 0.3);
+  --glass: rgba(12, 32, 40, 0.6);
+  --glass-strong: rgba(16, 42, 52, 0.78);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}

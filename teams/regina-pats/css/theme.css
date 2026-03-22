@@ -1,0 +1,20 @@
+/* Regina Pats — modrá + bílá */
+:root {
+  --bg-0: #050a14;
+  --bg-1: #0a1424;
+  --bg-2: #0e1c34;
+  --purple: #1e3a8a;
+  --purple-glow: #3b82f6;
+  --violet: #93c5fd;
+  --gold: #f8fafc;
+  --gold-soft: #e2e8f0;
+  --amber: #60a5fa;
+  --text: #f0f6fc;
+  --text-muted: #a8bdd8;
+  --text-dim: #6a7a94;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(59, 130, 246, 0.28);
+  --glass: rgba(14, 28, 52, 0.58);
+  --glass-strong: rgba(18, 36, 60, 0.78);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 20%, transparent);
+}

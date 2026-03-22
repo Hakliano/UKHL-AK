@@ -1,0 +1,20 @@
+/* Halifax Fire Aeros — oheň oranžová / červená */
+:root {
+  --bg-0: #120805;
+  --bg-1: #1f0f08;
+  --bg-2: #281208;
+  --purple: #8b2e0a;
+  --purple-glow: #ff6b35;
+  --violet: #ff9f1c;
+  --gold: #ff9f1c;
+  --gold-soft: #ffd4b8;
+  --amber: #ff4500;
+  --text: #fff5f0;
+  --text-muted: #e0b8a8;
+  --text-dim: #9a7060;
+  --stroke: rgba(255, 120, 60, 0.15);
+  --stroke-gold: rgba(255, 90, 40, 0.35);
+  --glass: rgba(40, 16, 10, 0.6);
+  --glass-strong: rgba(52, 20, 12, 0.78);
+  --shadow-glow: 0 0 60px rgba(255, 80, 30, 0.28);
+}

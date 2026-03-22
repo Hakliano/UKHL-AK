@@ -1,0 +1,20 @@
+/* Thunder Bay Sailors — modrá voda + bílá */
+:root {
+  --bg-0: #041a2e;
+  --bg-1: #0a2744;
+  --bg-2: #0f3558;
+  --purple: #0369a1;
+  --purple-glow: #38bdf8;
+  --violet: #7dd3fc;
+  --gold: #f0f9ff;
+  --gold-soft: #e0f2fe;
+  --amber: #bae6fd;
+  --text: #f8fafc;
+  --text-muted: #cbd5e1;
+  --text-dim: #64748b;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(56, 189, 248, 0.3);
+  --glass: rgba(10, 50, 90, 0.62);
+  --glass-strong: rgba(15, 65, 110, 0.82);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}

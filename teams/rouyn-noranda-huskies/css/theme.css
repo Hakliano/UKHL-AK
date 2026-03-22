@@ -1,0 +1,20 @@
+/* Rouyn-Noranda Huskies — šedomodrá + ledová */
+:root {
+  --bg-0: #0a0f14;
+  --bg-1: #121a22;
+  --bg-2: #1a2530;
+  --purple: #334155;
+  --purple-glow: #38bdf8;
+  --violet: #bae6fd;
+  --gold: #f8fafc;
+  --gold-soft: #e2e8f0;
+  --amber: #94a3b8;
+  --text: #f1f5f9;
+  --text-muted: #cbd5e1;
+  --text-dim: #64748b;
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-gold: rgba(56, 189, 248, 0.28);
+  --glass: rgba(25, 35, 48, 0.62);
+  --glass-strong: rgba(35, 48, 62, 0.82);
+  --shadow-glow: 0 0 60px color-mix(in srgb, var(--purple-glow) 22%, transparent);
+}
